@@ -35,7 +35,7 @@ A mobile-friendly web app for tracking personal and business income and expenses
 
 ##  Getting Started
 
-### Installation
+###  Installation
 
 bash
 # Install dependencies
@@ -58,7 +58,7 @@ npm run build
 npm run preview
 ```
 
-## Deployment Options
+## Deployment  Options
 
 **Option 1: Static Hosting (Free)**
 - Netlify, Vercel, GitHub Pages
