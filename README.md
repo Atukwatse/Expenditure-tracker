@@ -10,7 +10,7 @@ A mobile-friendly web app for tracking personal and business income and expenses
 - **Analytics**: Visual charts showing spending patterns
 
 ### Transaction Management
-- **Quick Add**: Floating action button (+) to add transactions instantly
+- **Quick Add**: Floating action button (+) to add transactions  instantly
 - **Transaction Types**: Income and Expense modes
 - **Categories**: 
   - Income: Salary, Stock, Sales
@@ -29,7 +29,7 @@ A mobile-friendly web app for tracking personal and business income and expenses
 - **Color-coded**: Easy identification by category and type
 
 ### Data Persistence
-- **Offline Storage**: Uses browser localStorage - no cloud needed
+- **Offline Storage**: Uses browser localStorage - no  cloud needed
 - **Automatic Save**: Every transaction saves instantly
 - **Data Export-ready**: All data stored in JSON format
 
@@ -62,7 +62,7 @@ npm run preview
 
 **Option 1: Static Hosting (Free)**
 - Netlify, Vercel, GitHub Pages
-- No backend needed - all data stored locally
+- No backend needed - all data stored  locally
 
 **Option 2: Web Server**
 ```bash
